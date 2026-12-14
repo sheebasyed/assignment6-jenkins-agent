@@ -1,0 +1,21 @@
+pipeline {
+    agent {
+        label 'azure-agent'
+    }
+
+    options {
+        timestamps()
+    }
+
+    stages {
+        stage('Verify Agent Execution') {
+            steps {
+                echo "Executing build on agent node: ${env.NODE_NAME}"
+                bat '''
+                    java -version
+                    echo Test pipeline succeeded on azure-vm-agent.
+                '''
+            }
+        }
+    }
+}
