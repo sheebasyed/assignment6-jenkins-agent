@@ -21,7 +21,7 @@ pipeline {
         stage('Validate Terraform') {
             steps {
                 dir("${TF_DIR}") {
-                    sh '''
+                    bat '''
                         terraform init -input=false
                         terraform fmt -check
                         terraform validate
