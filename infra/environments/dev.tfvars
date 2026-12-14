@@ -1,0 +1,14 @@
+resource_group_name     = "rg-jenkins-agent-dev"
+location                = "East US"
+vnet_name               = "vnet-jenkins-dev"
+vnet_address_space      = ["10.0.0.0/16"]
+subnet_name             = "snet-jenkins-agent"
+subnet_address_prefixes = ["10.0.1.0/24"]
+nsg_name                = "nsg-jenkins-agent"
+allowed_ssh_cidr        = "203.0.113.10/32"
+public_ip_name          = "pip-jenkins-agent-dev"
+nic_name                = "nic-jenkins-agent-dev"
+vm_name                 = "vm-jenkins-agent-01"
+vm_size                 = "Standard_B2s"
+admin_username          = "azureuser"
+ssh_public_key          = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC_PLACEHOLDER_KEY azureuser@dev"
